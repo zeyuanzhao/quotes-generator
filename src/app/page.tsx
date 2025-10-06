@@ -11,7 +11,7 @@ export default function Home() {
   const fetchQuote = async () => {
     const res = await fetch("https://api.api-ninjas.com/v1/quotes", {
       headers: {
-        "X-Api-Key": "m0kl+9Jc9Klta7Iuf5Mj7A==39UvLrwFdOLZpBab"
+        "X-Api-Key": "YOUR_API_KEY"
       }
     });
     const data  = await res.json();
